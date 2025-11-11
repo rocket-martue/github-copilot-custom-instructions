@@ -37,7 +37,7 @@ GitHub Copilotの動作をカスタマイズするための指示ファイルを
 
 ## ライセンス
 
-このカスタム指示は自由に使用・改変できるよ!
+このプロジェクトは [GNU General Public License v3.0](LICENSE) の下でライセンスされてるよ!
 
 ---
 
